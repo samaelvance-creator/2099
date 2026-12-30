@@ -4299,9 +4299,9 @@ const FView = (() => {
      quote:'Watched a Vortex psycho kill a boy on the old ferry pier, right in front of me. Didn\'t rob him. Didn\'t say a word. Just laughed the whole time.', qby:'Ferry pilot, La Ribera',
      lead:'Unknown', type:'Violence. Nothing else known.'},
     {id:'ghostline', name:'Ghostline', col:'24,255,170', motto:'You never saw us.', bounty:6500000, heat:34, members:'Unknown', turf:[], turfTxt:'No fixed turf. The net.',
-     desc:'Netrunners who slip through corporate firewalls like they aren\'t there. Data, secrets, blackouts and sabotage, sold to whoever pays. Ouroboros has hunted them for years and has never caught one alive.',
+     desc:'Divers who slip through corporate firewalls like they aren\'t there. Data, secrets, blackouts and sabotage, sold to whoever pays. Ouroboros has hunted them for years and has never caught one alive.',
      quote:'My ad feed went dark for one whole day. Best day of my life. Then a note: "You\'re welcome. —G"', qby:'Student, Meridian',
-     lead:'"Silverghost" (alias)', type:'Netrunning, data theft, sabotage for hire'}
+     lead:'"Silverghost" (alias)', type:'Diving, data theft, sabotage for hire'}
   ];
   const SCAN = [
     ['jackals', 'Unit 12: Jackal convoy breached the Restricted wall. Requesting backup.', 9],
@@ -4473,14 +4473,14 @@ const FView = (() => {
   /* ---------- CONTRACTED SERVICES: police, tactical, medics ---------- */
   const LW = [
     {id:'nbpd', name:'NBPD', full:'New Babylon Police Department', col:'58,160,255', tag:'CITY POLICE',
-     desc:'Rebuilt a few years after the Corporate War ended, out of whatever was left of the old city force. The badge says it serves New Babylon. The paychecks say otherwise: most of its budget comes from the corps, and most of its officers answer to whoever signed the contract. Now and then, when nobody important is watching, it still stops an ordinary crime.',
+     desc:'Rebuilt a few years after the Company War ended, out of whatever was left of the old city force. The badge says it serves New Babylon. The paychecks say otherwise: most of its budget comes from the corps, and most of its officers answer to whoever signed the contract. Now and then, when nobody important is watching, it still stops an ordinary crime.',
      quote:'Called them when my shop got robbed. They came three days later to ask if the thieves had damaged the Mirage billboard outside.', qby:'Shop owner, Meridian',
-     rows:[['LEADERSHIP', 'Arthur Krusen (Chief)'], ['STATUS', 'Active'], ['TYPE', 'City police, corporate security contracts'], ['FOUNDED', 'Re-established after the Second Corporate War']],
+     rows:[['LEADERSHIP', 'Arthur Krusen (Chief)'], ['STATUS', 'Active'], ['TYPE', 'City police, corporate security contracts'], ['FOUNDED', 'Re-established after the Second Company War']],
      slogan:'Order Above All.', sloganLbl:'SLOGAN'},
     {id:'spectre', name:'Spectre', full:'NBPD Tactical Operations // Spectre Unit', col:'226,236,248', tag:'TACTICAL OPS',
-     desc:'A special unit inside the NBPD\'s tactical operations division, and the most lethal thing the city owns. Spectre exists for one job: putting down chrome-psychos when their implants take their minds. During the Second Corporate War it ran on its own, answering to no one. When the war ended, it came back to the NBPD as a sub-branch, though nobody is sure it ever really stopped answering to no one.',
-     quote:'"That\'s no regular raid." "\'Cause those ain\'t regular cops. That\'s Spectre. When a chrome-psycho starts painting the walls, they get the call. Whatever\'s in that building, it\'s already dead. It just doesn\'t know yet."', qby:'Overheard, Meridian rooftops',
-     rows:[['LEADERSHIP', 'Captain "Wraith" (identity sealed)'], ['STATUS', 'Active'], ['TYPE', 'Chrome-psycho containment, high-threat response'], ['PARENT', 'NBPD Tactical Operations']],
+     desc:'A special unit inside the NBPD\'s tactical operations division, and the most lethal thing the city owns. Spectre exists for one job: stopping people lost to the Break when their implants take their minds. During the Second Company War it ran on its own, answering to no one. When the war ended, it came back to the NBPD as a sub-branch, though nobody is sure it ever really stopped answering to no one.',
+     quote:'"That\'s no regular raid." "\'Cause those ain\'t regular cops. That\'s Spectre. When somebody Breaks and goes loud, they get the call. Whatever\'s in that building, it\'s already dead. It just doesn\'t know yet."', qby:'Overheard, Meridian rooftops',
+     rows:[['LEADERSHIP', 'Captain "Wraith" (identity sealed)'], ['STATUS', 'Active'], ['TYPE', 'Break containment, high-threat response'], ['PARENT', 'NBPD Tactical Operations']],
      slogan:'Nothing Walks Away.', sloganLbl:'SLOGAN'},
     {id:'shock', name:'Shock Squad', full:'Shock Squad Emergency Response Inc.', col:'93,255,176', tag:'PRIVATE MEDICAL',
      desc:'An independent emergency company. They fly armored ambulances, carry real weapons, and will shoot their way into a firefight to pull out a client. Only a client: their cheapest plan costs more than most people in New Babylon earn in a year. If your subscription has lapsed, they will land, check your wrist, and leave.',
@@ -5986,9 +5986,9 @@ const CView = (() => {
      bio:'The only Vortex face the city knows by name. Nobody knows whether he leads them or just walks in front. The NBPD has three different death certificates for him.',
      q:['He waved at me from the dark. Then the lights went out.','Night guard, Coasthaven'],
      note:'He doesn\'t remember his real name. He likes Bang Bang better.'},
-    {id:'silverghost', short:'Silverghost', name:'Silverghost', alias:'', fac:'ghostline', grp:'gang', role:'Netrunner', pos:'50% 20%',
+    {id:'silverghost', short:'Silverghost', name:'Silverghost', alias:'', fac:'ghostline', grp:'gang', role:'Diver', pos:'50% 20%',
      cover:'chars/ghost.png', lock:{img:'chars/silverghost_px.jpg', box:[.45,.16,.74,.35], grid:[12,12]},
-     rows:[['Real name','[ENCRYPTED]','rd'],['Role','Netrunner'],['Status','Online'],['Type','ENTP'],['Bounty','₡ 6,500,000 (unclaimed)']],
+     rows:[['Real name','[ENCRYPTED]','rd'],['Role','Diver'],['Status','Online'],['Type','ENTP'],['Bounty','₡ 6,500,000 (unclaimed)']],
      habit:'Talks to people through their own devices. Signs every hack with a little ghost.',
      likes:['Other people\'s billboards','Her drones','Energy drinks'], dislikes:['Ouroboros security','Lag','Being seen'],
      bio:'Ghostline\'s only known name. Ouroboros has hunted her for years and has exactly three photos of her. All three are that ghost. If you are reading this file, she probably already knows.',
@@ -6034,7 +6034,7 @@ const CView = (() => {
      rows:[['Real name','██████ ██████','rd'],['Role','Captain'],['Status','████████','rd'],['Type','SEALED','rd']],
      habit:'Never takes the mask off on duty. Never says more than four words in a row.',
      likes:['Silence','██████','Going in first'], dislikes:['Reporters','████','Chrome-psychos still breathing'],
-     bio:'Captain of Spectre, the unit the city calls when a chrome-psycho starts painting the walls. First through the door, every time. Everything else about her is sealed.',
+     bio:'Captain of Spectre, the unit the city calls when somebody Breaks and goes loud. First through the door, every time. Everything else about her is sealed.',
      q:['She walked into a building with a psycho in it and walked out ten minutes later. Didn\'t even look tired.','Paramedic, Gild'],
      note:'Even the Chief needs a code from Spectre to open her file. He has asked twice. Spectre said no twice.'},
     {id:'ophelia', short:'Ophelia', name:'Ophelia Marsh', alias:'', fac:'shock', grp:'services', role:'Field Medic', pos:'50% 18%',
@@ -6064,9 +6064,9 @@ const CView = (() => {
      likes:['Quiet nights','War stories, told right','People who pay their tab'], dislikes:['Being asked to come back','Mercs who brag','Corp money in her bar'],
      bio:'A legendary merc who quit while she was still breathing. Now she owns Requiem, the bar in Meridian where the major leagues drink. She doesn\'t pour the drinks. She sells what she hears.',
      q:['Every big-league merc has sat at her bar. Half of them only got there because she let them.','Merc, Meridian'],
-     note:'One of the last major figures of the Corporate War still alive. She never says which side she fought for.'},
-    {id:'agnes', short:'Agnes', name:'Agnes Voss', alias:'', fac:'clinic', grp:'unaligned', role:'Ripperdoc', pos:'50% 14%',
-     rows:[['Role','Ripperdoc'],['Status','Open late'],['Type','INFJ'],['Former employer','Vitalis']],
+     note:'One of the last major figures of the Company War still alive. She never says which side she fought for.'},
+    {id:'agnes', short:'Agnes', name:'Agnes Voss', alias:'', fac:'clinic', grp:'unaligned', role:'Chromedoc', pos:'50% 14%',
+     rows:[['Role','Chromedoc'],['Status','Open late'],['Type','INFJ'],['Former employer','Vitalis']],
      habit:'Hums while she operates. Says "this won\'t hurt" every time. It always does.',
      likes:['Old TV shows','Clean tools','Patients who come back alive'], dislikes:['Vitalis','Cheap chrome','Questions about her eyes'],
      bio:'Built chrome for Vitalis until she quit and took her skills to the street. Now she runs a clinic in Meridian: cheap, good, and kind. Probably.',
@@ -7039,7 +7039,7 @@ const Anat = (() => {
     rig: {pu, pf, hf, ps, pt, EL, WR, SH, HIP}};
 })();
 
-/* ================= NETRUNNING: live 3D brain (raw WebGL, no libraries) ================= */
+/* ================= DIVING: live 3D brain (raw WebGL, no libraries) ================= */
 const Brain3D = (() => {
   // --- 3D simplex noise (Gustavson)
   const G3 = [[1,1,0],[-1,1,0],[1,-1,0],[-1,-1,0],[1,0,1],[-1,0,1],[1,0,-1],[-1,0,-1],[0,1,1],[0,-1,1],[0,1,-1],[0,-1,-1]];
@@ -7693,7 +7693,7 @@ void main(){
 const FSATrap = (() => {
   const P = [
     'Formal name: the Federation States of America. A union of states on the northern continent, and once the richest nation on Earth.',
-    'Once, it built the cars, the planes and the net everyone else used. Once, its word could end a war. Then came the corporate wars, the debt, and the year the federal government had to borrow its own capital back from the corps.',
+    'Once, it built the cars, the planes and the net everyone else used. Once, its word could end a war. Then came the company wars, the debt, and the year the federal government had to borrow its own capital back from the corps.',
     'Now it holds what it can. The south broke away first. The west coast followed. A single state still connects the FSA to the other ocean, and nobody in the capital will say how long that lasts.',
     'The federal government still claims New Babylon. New Babylon has never once answered.',
     'What the FSA does not tell its people is why the west coast really fell. The official report says rebels. The real one says'
@@ -7984,19 +7984,19 @@ const Archive = (() => {
     {dir:'city', id:'c2027', name:'2027_first_war.rec', src:'OUROBOROS ARCHIVE', date:'2027-09-17', cls:'HISTORICAL',
      body:`<p>It started as a contract dispute and ended as a war on three continents. The corps fought with private armies, then with whole countries.</p>
 <p>New Babylon stayed out of the shooting and got rich selling to everyone. La Ribera's factories ran day and night, and a small FSA defense supplier there turned into WarTech.</p>
-<p>Ouroboros came out of the war as the company that kept the old net standing while everything else burned. Casualties worldwide: <z n=11></z>.</p>`},
+<p>Ouroboros came out of the war as the company that kept the first net standing while everything else burned. Casualties worldwide: <z n=11></z>.</p>`},
     {dir:'city', id:'c2033', name:'2033_autonomy.rec', src:'OUROBOROS ARCHIVE', date:'2033-01-01', cls:'HISTORICAL',
      body:`<p>The war left the FSA broke. The federal government tried to take New Babylon back by decree and sent troops to make the point. They were turned around at the La Ribera gates <x>without a shot fired, because the corps had already bought their commanders.</x></p>
 <p>The corps paid the country's war debt. In return, New Babylon got a charter: an autonomous city that answers to no one.</p>
 <p>In practice, it answers to its board.</p>`},
     {dir:'city', id:'c2051', name:'2051_breach.rec', src:'OUROBOROS NET SECURITY', date:'2051-06-30', cls:'CLASSIFIED',
-     body:`<p>The street calls them the legendary old netrunner. This file has the name: <z n=14></z>.</p>
-<p>The runner opened a door in the old net and let the machines through: AIs built for wars and markets, which nobody controlled anymore. For eleven days banks emptied, grids went dark and planes flew to places nobody had sent them.</p>
+     body:`<p>The street calls them the legendary old diver. This file has the name: <z n=14></z>.</p>
+<p>The runner opened a door in the first net and let the machines through: AIs built for wars and markets, which nobody controlled anymore. For eleven days banks emptied, grids went dark and planes flew to places nobody had sent them.</p>
 <p>Ouroboros sealed the hole in <x>six weeks</x>. What it built over the hole is called the Wall. Everything outside it is lost. Everything inside it is ours.</p>
-<p>The netrunner's status: <x>never found.</x></p>`},
+<p>The diver's status: <x>never found.</x></p>`},
     {dir:'city', id:'c2062', name:'2062_tower.rec', src:'OUROBOROS SECURITY', date:'2062-██-██', cls:'CLASSIFIED',
      body:`<p>A bomb was carried into the Ouroboros Tower by <z n=9></z>. Graves found it with ninety seconds on the clock. The tower stood.</p>
-<p>Rival corps saw a crack in Ouroboros and moved on it the same month. The Second Corporate War ran for <x>two years</x> and ended in a stalemate nobody signed.</p>
+<p>Rival corps saw a crack in Ouroboros and moved on it the same month. The Second Company War ran for <x>two years</x> and ended in a stalemate nobody signed.</p>
 <p class="ar-note">SYSTEMS NOTE · During the emergency power cut, Wall integrity fell to 97.1% for 41 seconds. Logged as a power fluctuation. No breach detected. Case closed.</p>`},
     {dir:'city', id:'c2072', name:'2072_red_jade.rec', src:'OUROBOROS FINANCE', date:'2072-03-08', cls:'INTERNAL',
      body:`<p>Red Jade opened its first New Babylon branch in a Rookery storefront. Today it holds debt on <x>one in three citizens</x>.</p>
@@ -8020,7 +8020,7 @@ const Archive = (() => {
 <p>Reminder to the board: the Wall is not a public service. It is a product, and everyone pays.</p>`},
     {dir:'corps', id:'kwar', name:'wartech.int', src:'OUROBOROS INTELLIGENCE', date:'2098-08-14', cls:'CONFIDENTIAL',
      body:`<p>FSA arms maker. Rifles, armor, drones, exoframes, and the only hover tanks in the city. Director of Sales: Helen Mercer.</p>
-<p>WarTech sold weapons to both sides of the Second Corporate War <x>through eleven shell companies</x>. Nobody has proven it, so nobody minds.</p>`},
+<p>WarTech sold weapons to both sides of the Second Company War <x>through eleven shell companies</x>. Nobody has proven it, so nobody minds.</p>`},
     {dir:'corps', id:'kred', name:'red_jade.int', src:'OUROBOROS INTELLIGENCE', date:'2098-10-02', cls:'CONFIDENTIAL',
      body:`<p>A bank from the eastern continent that grew into a mega corporation faster than anyone predicted. Founder: Lin Meihua, called the Jade Fox.</p>
 <p>Red Jade recently started making weapons. Our analysts give two reasons: to protect its money, or to collect it. <x>We think both.</x></p>`},
@@ -8111,10 +8111,10 @@ const Archive = (() => {
 const TView = (() => {
   const EV = [
     ['1999', '255,212,0',  'FOUNDED',   'New Babylon rises',     'Built on the east coast in record time. Then it grows, slowly.'],
-    ['2027', '255,70,90',  'WAR',       'First Corporate War',   'The corps go to war across the whole globe.'],
+    ['2027', '255,70,90',  'WAR',       'First Company War',   'The corps go to war across the whole globe.'],
     ['2033', '255,212,0',  'AUTONOMY',  'A city of its own',     'The FSA steps in and fumbles it. The corps save the country, and New Babylon answers to no one.'],
-    ['2051', '5,217,232',  'AI BREACH', 'The machines get loose','A legendary old netrunner sets the AIs free. Patched within weeks, or the world was done. The Wall goes up.'],
-    ['2062', '255,70,90',  'WAR',       'The tower stands',      'Someone tries to bomb Ouroboros Tower. Graves stops it, rivals smell weakness, and the Second Corporate War ends in stalemate.'],
+    ['2051', '5,217,232',  'AI BREACH', 'The machines get loose','A legendary old diver sets the AIs free. Patched within weeks, or the world was done. The Wall goes up.'],
+    ['2062', '255,70,90',  'WAR',       'The tower stands',      'Someone tries to bomb Ouroboros Tower. Graves stops it, rivals smell weakness, and the Second Company War ends in stalemate.'],
     ['2072', '76,174,128', 'RED JADE',  'A new bank',            'Red Jade grows faster than anyone thought possible, and puts chrome on credit for anyone.'],
     ['2099', '255,255,255','NOW',       'You are here',          'New Babylon, 2099. The rest is up to you.']
   ];
@@ -8139,7 +8139,7 @@ const TView = (() => {
         <div class="tl-wtxt">
           <span class="mono tl-wk">CITY ENTRY // NB-001</span>
           <h2>So, what is New Babylon?</h2>
-          <p>A coastal megacity on the east coast of the FSA, and the only city in the country that answers to no one. Built in 1999, handed to the corps after the First Corporate War, it runs on Credits, chrome and whoever is holding the gun.</p>
+          <p>A coastal megacity on the east coast of the FSA, and the only city in the country that answers to no one. Built in 1999, handed to the corps after the First Company War, it runs on Credits, chrome and whoever is holding the gun.</p>
           <p>Nine districts, from the towers of the Pinnacle to the open desert of the Wastes. Everyone here came for something. Not everyone leaves with it.</p>
           <blockquote><p>“Come for the work. Stay for life.”</p><cite class="mono">— City billboard, 1999. Still up in the Rookery. Someone crossed out “for life” and wrote “forever”.</cite></blockquote>
         </div>
@@ -8370,7 +8370,7 @@ const ChromeView = (() => {
   const A = Anat, W = A.W, H = A.H, CX = A.CX;
   const SYS = [
     {k: 'cortex', side: 'l', name: 'CORTEX', orig: 'Frontal cortex', rgb: '255,120,200', mode: 'region',
-     d: 'The thinking part. Chrome here boosts memory and focus, and gives netrunners room to carry more hacks.', u: ['Memory boost', 'Hack buffer', 'Focus chip']},
+     d: 'The thinking part. Chrome here boosts memory and focus, and gives divers room to carry more hacks.', u: ['Memory boost', 'Hack buffer', 'Focus chip']},
     {k: 'nerve', side: 'l', name: 'NERVE NET', orig: 'Nervous system', rgb: '255,205,80', mode: 'layer', layer: 'nerves',
      d: 'The wiring between brain and body. Faster nerves mean faster reactions, cleaner dodges and less pain.', u: ['Reflex tuner', 'Pain editor', 'Reaction booster']},
     {k: 'frame', side: 'l', name: 'FRAME', orig: 'Skeleton', rgb: '220,238,255', mode: 'layer', layer: 'bones',
@@ -8382,7 +8382,7 @@ const ChromeView = (() => {
     {k: 'optics', side: 'r', name: 'OPTICS', orig: 'Face & eyes', rgb: '5,217,232', mode: 'region',
      d: 'Eyes, mostly. Optics zoom, scan, record and tag targets. Other face chrome changes your voice or your whole face.', u: ['Scanner eyes', 'Zoom lens', 'Face mod']},
     {k: 'os', side: 'r', name: 'CORE OS', orig: 'Operating system', rgb: '5,217,232', mode: 'region',
-     d: 'The chip at the top of the spine that runs everything else. One per body: a Deck for netrunning, a Booster that slows time, or an Overdrive for pure combat.', u: ['Deck', 'Booster', 'Overdrive']},
+     d: 'The chip at the top of the spine that runs everything else. One per body: a Deck for diving, a Booster that slows time, or an Overdrive for pure combat.', u: ['Deck', 'Booster', 'Overdrive']},
     {k: 'blood', side: 'r', name: 'BLOODLINE', orig: 'Circulatory system', rgb: '255,70,90', mode: 'layer', layer: 'vessels',
      d: 'Heart, blood and lungs. Chrome here keeps you alive: faster healing, more stamina, a second wind when you\'re bleeding out.', u: ['Synthetic heart', 'Blood pump', 'Auto-injector']},
     {k: 'hands', side: 'r', name: 'HANDS', orig: 'Hands', rgb: '255,212,0', mode: 'region',
@@ -8400,7 +8400,7 @@ const ChromeView = (() => {
     ['MILSPEC', 'Built for soldiers. Brutal, heavy and illegal to own.', '255,212,0'],
     ['PROTOTYPE', 'Nobody\'s sure what it does yet. Including the people who made it.', '230,90,255']];
   const SHOPS = [
-    ['RIPPERDOCS', 'Back rooms, no questions. Most of the chrome in this city went in here.', 'CASH ONLY', '255,70,90'],
+    ['CHROMEDOCS', 'Back rooms, no questions. Most of the chrome in this city went in here.', 'CASH ONLY', '255,70,90'],
     ['SPECIALTY & CHAIN STORES', 'Off-the-shelf parts with a warranty nobody reads.', 'OFF THE SHELF', '255,212,0'],
     ['COSMETIC CLINICS', 'New faces, new skin, new eyes. Expensive and spotless.', 'PRICEY', '230,90,255'],
     ['HOSPITALS', 'Medical chrome for the sick and the hurt, if your insurance agrees.', 'INSURANCE', '5,217,232']];
@@ -8468,7 +8468,7 @@ const ChromeView = (() => {
             <div style="--c:255,140,40"><em class="mono">STAGE 02</em><b>The blur</b><p>You can't tell what's real anymore. Friends look like threats, and every shadow is someone coming for you.</p></div>
             <div style="--c:255,42,70"><em class="mono">STAGE 03</em><b>Gone</b><p>No sanity left. Just a body full of chrome that doesn't stop, doesn't feel and doesn't know who it used to be.</p></div>
           </div>
-          <div class="cc-brk-ft"><img src="logos/spectre.png" alt="Spectre" loading="lazy"><p><b>When someone breaks, the city calls Spectre.</b> The NBPD unit that exists for one job: putting down chrome-psychos before they paint the walls. <span class="mono">NOTHING WALKS AWAY.</span></p></div>
+          <div class="cc-brk-ft"><img src="logos/spectre.png" alt="Spectre" loading="lazy"><p><b>When someone breaks, the city calls Spectre.</b> The NBPD unit that exists for one job: stopping people lost to the Break before anyone gets hurt. <span class="mono">NOTHING WALKS AWAY.</span></p></div>
         </section>
       </div>
       <section class="cc-net">
@@ -8479,8 +8479,8 @@ const ChromeView = (() => {
           <span class="cc-cn a"></span><span class="cc-cn b"></span><span class="cc-cn c"></span><span class="cc-cn d"></span>
         </div>
         <div class="cc-ninfo">
-          <header><span class="mono">03</span><b>Netrunning</b><small class="mono">Both need a Deck in your Core OS.</small></header>
-          <div class="cc-nr" style="--c:5,217,232"><div class="cc-nh"><b>QUICKHACKS</b><em class="mono">FAST · IN A BLINK</em></div>
+          <header><span class="mono">03</span><b>Diving</b><small class="mono">Both need a Deck in your Core OS.</small></header>
+          <div class="cc-nr" style="--c:5,217,232"><div class="cc-nh"><b>SPIKES</b><em class="mono">FAST · IN A BLINK</em></div>
             <p>Fast tricks loaded into your Deck's slots and fired off in a blink: short out someone's chrome, cook them from the inside, blind their optics, jam their gun. Small and quick, and some of them are lethal.</p>
             <span class="cc-us"><em>Short circuit</em><em>Overheat</em><em>Blind</em><em>Jam weapon</em></span></div>
           <div class="cc-nr" style="--c:255,70,90"><div class="cc-nh"><b>DEEP DIVE</b><em class="mono">SLOW · BODY LEFT BEHIND</em></div>
@@ -8488,7 +8488,7 @@ const ChromeView = (() => {
           <div class="cc-nr" style="--c:235,235,245"><div class="cc-nh"><b>THE TELL</b><em class="mono">RED PUPILS · WHITE CURSOR</em></div>
             <p>Every Deck gives its user away. The moment a runner jacks in, their pupils flash red with a tiny white square in the middle, like a cursor, whatever color their eyes were a second ago. See it across the room and you have about one heartbeat to move.</p></div>
         </div>
-        <div class="cc-warn"><b class="mono">⚠ WARNING</b><span>Beware of netrunners. And remember: never attempt to go outside the Wall.</span></div>
+        <div class="cc-warn"><b class="mono">⚠ WARNING</b><span>Beware of divers. And remember: never attempt to go outside the Wall.</span></div>
       </section>
       <section class="cc-pan cc-arm">
         <header><span class="mono">04</span><b>Weapons</b><small class="mono">Everyone in this city is armed. Most of them badly.</small></header>
